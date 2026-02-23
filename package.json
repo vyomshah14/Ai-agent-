@@ -1,7 +1,7 @@
 {
   "name": "file-system-agent",
   "version": "1.0.0",
-  "description": "",
+  "description": "This project is a **local AI-powered filesystem agent** that translates natural language into actual file operations. Built with LangChain and Ollama, it allows you to manage files using plain English while keeping everything securely contained within a local `workspace` directory.",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -20,5 +20,13 @@
     "@types/node": "^25.3.0",
     "tsx": "^4.21.0",
     "typescript": "^5.9.3"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Daksh-create349/File-System-Toolkit-Agent.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Daksh-create349/File-System-Toolkit-Agent/issues"
+  },
+  "homepage": "https://github.com/Daksh-create349/File-System-Toolkit-Agent#readme"
 }
